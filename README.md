@@ -12,19 +12,19 @@
 <br>
 
 <a href="https://harsh-portfolio-sigma-bay.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-DC2626?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-DC2626?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/>
 </a>
 <a href="https://www.linkedin.com/in/harsh-sanchaniya-10310b3a2/">
-<img src="https://img.shields.io/badge/LinkedIn-DC2626?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-DC2626?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="mailto:harshsanchaniya2@gmail.com">
-<img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/>
 </a>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=harsh0416-P&color=DC2626&style=flat-square&label=PROFILE+VIEWS"/>
-<img src="https://img.shields.io/github/followers/harsh0416-P?style=flat-square&logo=github&color=DC2626"/>
+<img src="https://komarev.com/ghpvc/?username=harsh0416-P&amp;color=DC2626&amp;style=flat-square&amp;label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/harsh0416-P?style=flat-square&amp;logo=github&amp;color=DC2626" alt="GitHub followers"/>
 
 <br><br>
 
@@ -66,7 +66,7 @@ My career goal is to become an AI Engineer with strong foundations in data scien
 
 <h3>AI Data Analyst Platform</h3>
 
-<img src="https://img.shields.io/badge/Analytics%20Engineering-DC2626?style=flat-square"/>
+<img src="https://img.shields.io/badge/Analytics%20Engineering-DC2626?style=flat-square" alt="Analytics Engineering"/>
 
 An integrated analytical platform combining automated data analysis, optimized queries, visualization, caching, and security auditing.
 
@@ -84,7 +84,7 @@ An integrated analytical platform combining automated data analysis, optimized q
 <br><br>
 
 <a href="https://github.com/harsh0416-P/ai-data-analyst-platform">
-<img src="https://img.shields.io/badge/View%20Repository-DC2626?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/View%20Repository-DC2626?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Repository"/>
 </a>
 
 </td>
@@ -92,7 +92,7 @@ An integrated analytical platform combining automated data analysis, optimized q
 
 <h3>AI-Powered NL-SQL Analyst</h3>
 
-<img src="https://img.shields.io/badge/Generative%20AI-DC2626?style=flat-square"/>
+<img src="https://img.shields.io/badge/Generative%20AI-DC2626?style=flat-square" alt="Generative AI"/>
 
 A prototype conversational analytics assistant that translates natural-language questions into SQL queries.
 
@@ -110,7 +110,7 @@ A prototype conversational analytics assistant that translates natural-language 
 <br><br>
 
 <a href="https://github.com/harsh0416-P/ai-powered-nl-sql-analyst">
-<img src="https://img.shields.io/badge/View%20Repository-DC2626?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/View%20Repository-DC2626?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Repository"/>
 </a>
 
 </td>
@@ -121,7 +121,7 @@ A prototype conversational analytics assistant that translates natural-language 
 
 <h3>Real Estate Forecasting Dashboard</h3>
 
-<img src="https://img.shields.io/badge/Time%20Series%20Forecasting-DC2626?style=flat-square"/>
+<img src="https://img.shields.io/badge/Time%20Series%20Forecasting-DC2626?style=flat-square" alt="Time Series Forecasting"/>
 
 A forecasting application for analyzing monthly average property listing prices using synthetic data.
 
@@ -139,7 +139,7 @@ A forecasting application for analyzing monthly average property listing prices 
 <br><br>
 
 <a href="https://github.com/harsh0416-P/real-estate-forecasting-dashboard">
-<img src="https://img.shields.io/badge/View%20Repository-DC2626?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/View%20Repository-DC2626?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Repository"/>
 </a>
 
 </td>
@@ -147,7 +147,7 @@ A forecasting application for analyzing monthly average property listing prices 
 
 <h3>Signova AI</h3>
 
-<img src="https://img.shields.io/badge/Computer%20Vision-DC2626?style=flat-square"/>
+<img src="https://img.shields.io/badge/Computer%20Vision-DC2626?style=flat-square" alt="Computer Vision"/>
 
 An AI-powered accessibility project designed to bridge communication gaps between Deaf and hearing individuals.
 
@@ -164,7 +164,7 @@ An AI-powered accessibility project designed to bridge communication gaps betwee
 <br><br>
 
 <a href="https://github.com/harsh0416-P/Signova_AI">
-<img src="https://img.shields.io/badge/View%20Repository-DC2626?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/View%20Repository-DC2626?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Repository"/>
 </a>
 
 </td>
@@ -175,7 +175,7 @@ An AI-powered accessibility project designed to bridge communication gaps betwee
 
 <h3>SkyGuardian AI</h3>
 
-<img src="https://img.shields.io/badge/Environmental%20Analytics-DC2626?style=flat-square"/>
+<img src="https://img.shields.io/badge/Environmental%20Analytics-DC2626?style=flat-square" alt="Environmental Analytics"/>
 
 An environmental analytics dashboard developed for the NASA Space Apps Challenge.
 
@@ -193,7 +193,7 @@ An environmental analytics dashboard developed for the NASA Space Apps Challenge
 
 <h3>Personal Portfolio</h3>
 
-<img src="https://img.shields.io/badge/Web%20Development-DC2626?style=flat-square"/>
+<img src="https://img.shields.io/badge/Web%20Development-DC2626?style=flat-square" alt="Web Development"/>
 
 A personal portfolio website showcasing my technical projects, professional experience, education, and skills.
 
@@ -207,11 +207,11 @@ A personal portfolio website showcasing my technical projects, professional expe
 <br>
 
 <a href="https://harsh-portfolio-sigma-bay.vercel.app/">
-<img src="https://img.shields.io/badge/Live%20Website-DC2626?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Live%20Website-DC2626?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Live Website"/>
 </a>
 
 <a href="https://github.com/harsh0416-P/Harsh_Portfolio">
-<img src="https://img.shields.io/badge/Source%20Code-DC2626?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Source%20Code-DC2626?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code"/>
 </a>
 
 </td>
@@ -246,12 +246,12 @@ A personal portfolio website showcasing my technical projects, professional expe
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
-![Polars](https://img.shields.io/badge/Polars-CD792C?style=for-the-badge&logo=polars&logoColor=white)
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&amp;logo=duckdb&amp;logoColor=black" alt="DuckDB"/>
+<img src="https://img.shields.io/badge/Polars-CD792C?style=for-the-badge&amp;logo=polars&amp;logoColor=white" alt="Polars"/>
 
 </div>
 
@@ -259,13 +259,13 @@ A personal portfolio website showcasing my technical projects, professional expe
 
 <div align="center">
 
-![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![Prophet](https://img.shields.io/badge/Prophet-DC2626?style=for-the-badge)
-![Vanna](https://img.shields.io/badge/Vanna%20AI-7F1D1D?style=for-the-badge)
-![PandasAI](https://img.shields.io/badge/PandasAI-150458?style=for-the-badge)
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" alt="Scikit Learn"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&amp;logo=ollama&amp;logoColor=white" alt="Ollama"/>
+<img src="https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&amp;logo=meta&amp;logoColor=white" alt="Llama"/>
+<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&amp;logo=mlflow&amp;logoColor=white" alt="MLflow"/>
+<img src="https://img.shields.io/badge/Prophet-DC2626?style=for-the-badge" alt="Prophet"/>
+<img src="https://img.shields.io/badge/Vanna%20AI-7F1D1D?style=for-the-badge" alt="Vanna"/>
+<img src="https://img.shields.io/badge/PandasAI-150458?style=for-the-badge" alt="PandasAI"/>
 
 </div>
 
@@ -273,12 +273,12 @@ A personal portfolio website showcasing my technical projects, professional expe
 
 <div align="center">
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Superset](https://img.shields.io/badge/Apache%20Superset-20A6C9?style=for-the-badge&logo=apachesuperset&logoColor=white)
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&amp;logo=powerbi&amp;logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&amp;logo=microsoftexcel&amp;logoColor=white" alt="Excel"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&amp;logo=streamlit&amp;logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&amp;logo=plotly&amp;logoColor=white" alt="Plotly"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" alt="Matplotlib"/>
+<img src="https://img.shields.io/badge/Apache%20Superset-20A6C9?style=for-the-badge&amp;logo=apachesuperset&amp;logoColor=white" alt="Superset"/>
 
 </div>
 
@@ -286,13 +286,13 @@ A personal portfolio website showcasing my technical projects, professional expe
 
 <div align="center">
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&amp;logo=django&amp;logoColor=white" alt="Django"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&amp;logo=jupyter&amp;logoColor=white" alt="Jupyter"/>
 
 </div>
 
@@ -347,7 +347,7 @@ A three-month, project-based internship covering data analytics, business intell
 <div align="center">
 
 <a href="https://github.com/harsh0416-P/cynaris-internship-Harsh">
-<img src="https://img.shields.io/badge/Explore%20Full%20Internship%20Portfolio-DC2626?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore%20Full%20Internship%20Portfolio-DC2626?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Full Internship Portfolio"/>
 </a>
 
 </div>
@@ -380,11 +380,11 @@ A three-month, project-based internship covering data analytics, business intell
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Internship-12%20Weeks-DC2626?style=for-the-badge&labelColor=14080A"/>
-<img src="https://img.shields.io/badge/Benchmark-100K%20Rows-DC2626?style=for-the-badge&labelColor=14080A"/>
-<img src="https://img.shields.io/badge/Forecasting-6%20Months-DC2626?style=for-the-badge&labelColor=14080A"/>
-<img src="https://img.shields.io/badge/SQL%20Safety%20Tests-9%2F9-DC2626?style=for-the-badge&labelColor=14080A"/>
-<img src="https://img.shields.io/badge/Forecast%20Tests-5%2F5-DC2626?style=for-the-badge&labelColor=14080A"/>
+<img src="https://img.shields.io/badge/Internship-12%20Weeks-DC2626?style=for-the-badge&amp;labelColor=14080A" alt="Internship 12 Weeks"/>
+<img src="https://img.shields.io/badge/Benchmark-100K%20Rows-DC2626?style=for-the-badge&amp;labelColor=14080A" alt="Benchmark 100K Rows"/>
+<img src="https://img.shields.io/badge/Forecasting-6%20Months-DC2626?style=for-the-badge&amp;labelColor=14080A" alt="Forecasting 6 Months"/>
+<img src="https://img.shields.io/badge/SQL%20Safety%20Tests-9%2F9-DC2626?style=for-the-badge&amp;labelColor=14080A" alt="SQL Safety Tests 9/9"/>
+<img src="https://img.shields.io/badge/Forecast%20Tests-5%2F5-DC2626?style=for-the-badge&amp;labelColor=14080A" alt="Forecast Tests 5/5"/>
 
 </div>
 
@@ -444,9 +444,9 @@ CGPA: 7.72 / 10
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Data%20Analytics-Foundation-7F1D1D?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data%20Science-Development-DC2626?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI%20Engineering-Goal-EF4444?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data%20Analytics-Foundation-7F1D1D?style=for-the-badge" alt="Data Analytics Foundation"/>
+<img src="https://img.shields.io/badge/Data%20Science-Development-DC2626?style=for-the-badge" alt="Data Science Development"/>
+<img src="https://img.shields.io/badge/AI%20Engineering-Goal-EF4444?style=for-the-badge" alt="AI Engineering Goal"/>
 
 </div>
 
@@ -461,20 +461,12 @@ I am interested in opportunities across Data Analytics, Data Science, Business I
 <div align="center">
 
 <a href="https://github.com/harsh0416-P?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20Repositories-DC2626?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore%20Repositories-DC2626?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Repositories"/>
 </a>
 
 <a href="https://github.com/harsh0416-P">
-<img src="https://img.shields.io/github/followers/harsh0416-P?style=for-the-badge&logo=github&color=DC2626&label=Followers"/>
+<img src="https://img.shields.io/github/followers/harsh0416-P?style=for-the-badge&amp;logo=github&amp;color=DC2626&amp;label=Followers" alt="GitHub followers"/>
 </a>
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=harsh0416-P&amp;bg_color=0d1117&amp;color=F87171&amp;line=EF4444&amp;point=FFFFFF&amp;area=true&amp;hide_border=true"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=harsh0416-P&amp;bg_color=FFFFFF&amp;color=DC2626&amp;line=DC2626&amp;point=24292F&amp;area=true&amp;hide_border=true"/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=harsh0416-P&amp;theme=github-compact&amp;hide_border=true" alt="GitHub Activity Graph"/>
-</picture>
 
 <br><br>
 
@@ -503,19 +495,19 @@ View my live GitHub contribution history
 <div align="center">
 
 <a href="https://harsh-portfolio-sigma-bay.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-DC2626?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-DC2626?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/>
 </a>
 
 <a href="https://www.linkedin.com/in/harsh-sanchaniya-10310b3a2/">
-<img src="https://img.shields.io/badge/LinkedIn-DC2626?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-DC2626?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="mailto:harshsanchaniya2@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-DC2626?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-DC2626?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail"/>
 </a>
 
 <a href="https://github.com/harsh0416-P">
-<img src="https://img.shields.io/badge/GitHub-DC2626?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-DC2626?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
 </a>
 
 <br><br>
