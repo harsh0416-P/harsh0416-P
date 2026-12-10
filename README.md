@@ -4,6 +4,35 @@ I’m an MSc Data Science student at **REVA University, Bengaluru**, and a data 
 
 [Portfolio](https://harsh-portfolio-sigma-bay.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/harsh-sanchaniya-10310b3a2/) · [Email](mailto:harshsanchaniya2@gmail.com)
 
+## Internship in practice
+
+[Explore the 12-week Cynaris portfolio](https://github.com/harsh0416-P/cynaris-internship-Harsh) · [Watch the capstone unfold in the final pull request](https://github.com/harsh0416-P/cynaris-internship-Harsh/pull/58)
+
+![Animated capstone workflow: validate data, explore patterns, query with DuckDB, audit and report](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=1800&pause=800&color=0891B2&width=560&lines=01++Validate+the+dataset;02++Explore+patterns+with+automated+EDA;03++Query+and+benchmark+with+DuckDB;04++Audit+results+and+generate+reports)
+
+### Which queries benefited most from DuckDB?
+
+```mermaid
+xychart-beta
+    title "Speedup over Pandas on 100,000 benchmark rows"
+    x-axis [City, Property, Transaction]
+    y-axis "Speedup (times)" 0 --> 4
+    bar [2.31, 1.68, 3.09]
+```
+
+Transaction aggregation saw the largest gain (**3.09×**), followed by city (**2.31×**) and property (**1.68×**). The benchmark repeated 600 synthetic records. [Benchmark results](https://github.com/harsh0416-P/ai-data-analyst-platform)
+
+### How I tested the price forecast
+
+```mermaid
+pie showData
+    title Historical months used for model evaluation
+    "Training" : 18
+    "Held out for testing" : 6
+```
+
+I trained on the first 18 months and evaluated the next six. Mean absolute percentage error was **11.44%** on that synthetic holdout. [Forecasting dashboard](https://github.com/harsh0416-P/real-estate-forecasting-dashboard)
+
 ## Featured Projects
 
 ### [AI Data Analyst Platform](https://github.com/harsh0416-P/ai-data-analyst-platform)
