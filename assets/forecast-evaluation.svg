@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 132" font-family="system-ui, sans-serif">
+<title>Forecast evaluation: 18 training months followed by 6 held-out months</title>
+<style>@keyframes reveal{0%{transform:scaleX(.02)}35%,100%{transform:scaleX(1)}}.bar{transform-box:fill-box;transform-origin:left;animation:reveal 7s ease-out infinite}@media(prefers-reduced-motion:reduce){.bar{animation:none}}</style>
+<rect width="600" height="132" rx="14" fill="#12263a"/>
+<text x="18" y="32" font-size="22" fill="#edf5fa">24 months of listing prices</text><rect class="bar" x="18" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0s"/>
+<rect class="bar" x="41.5" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.035s"/>
+<rect class="bar" x="65" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.07s"/>
+<rect class="bar" x="88.5" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.10500000000000001s"/>
+<rect class="bar" x="112" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.14s"/>
+<rect class="bar" x="135.5" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.17500000000000002s"/>
+<rect class="bar" x="159" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.21000000000000002s"/>
+<rect class="bar" x="182.5" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.24500000000000002s"/>
+<rect class="bar" x="206" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.28s"/>
+<rect class="bar" x="229.5" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.31500000000000006s"/>
+<rect class="bar" x="253" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.35000000000000003s"/>
+<rect class="bar" x="276.5" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.385s"/>
+<rect class="bar" x="300" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.42000000000000004s"/>
+<rect class="bar" x="323.5" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.45500000000000007s"/>
+<rect class="bar" x="347" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.49000000000000005s"/>
+<rect class="bar" x="370.5" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.525s"/>
+<rect class="bar" x="394" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.56s"/>
+<rect class="bar" x="417.5" y="51" width="20" height="32" rx="3" fill="#51d6c6" style="animation-delay:0.5950000000000001s"/>
+<rect class="bar" x="441" y="51" width="20" height="32" rx="3" fill="#f4be6b" style="animation-delay:0.6300000000000001s"/>
+<rect class="bar" x="464.5" y="51" width="20" height="32" rx="3" fill="#f4be6b" style="animation-delay:0.665s"/>
+<rect class="bar" x="488" y="51" width="20" height="32" rx="3" fill="#f4be6b" style="animation-delay:0.7000000000000001s"/>
+<rect class="bar" x="511.5" y="51" width="20" height="32" rx="3" fill="#f4be6b" style="animation-delay:0.7350000000000001s"/>
+<rect class="bar" x="535" y="51" width="20" height="32" rx="3" fill="#f4be6b" style="animation-delay:0.77s"/>
+<rect class="bar" x="558.5" y="51" width="20" height="32" rx="3" fill="#f4be6b" style="animation-delay:0.805s"/><text x="18" y="113" font-size="18" fill="#71e4d8">Training · 18 months</text><text x="388" y="113" font-size="18" fill="#ffcf85">Holdout · 6 months</text>
+</svg>

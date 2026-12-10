@@ -12,24 +12,13 @@ I’m an MSc Data Science student at **REVA University, Bengaluru**, and a data 
 
 ### Which queries benefited most from DuckDB?
 
-```mermaid
-xychart-beta
-    title "Speedup over Pandas on 100,000 benchmark rows"
-    x-axis [City, Property, Transaction]
-    y-axis "Speedup (times)" 0 --> 4
-    bar [2.31, 1.68, 3.09]
-```
+![DuckDB speedup over Pandas by query: city 2.31×, property 1.68×, transaction 3.09×](assets/query-speedup.svg)
 
 Transaction aggregation saw the largest gain (**3.09×**), followed by city (**2.31×**) and property (**1.68×**). The benchmark repeated 600 synthetic records. [Benchmark results](https://github.com/harsh0416-P/ai-data-analyst-platform)
 
 ### How I tested the price forecast
 
-```mermaid
-pie showData
-    title Historical months used for model evaluation
-    "Training" : 18
-    "Held out for testing" : 6
-```
+![Forecast evaluation timeline: 18 training months followed by 6 held-out months](assets/forecast-evaluation.svg)
 
 I trained on the first 18 months and evaluated the next six. Mean absolute percentage error was **11.44%** on that synthetic holdout. [Forecasting dashboard](https://github.com/harsh0416-P/real-estate-forecasting-dashboard)
 
@@ -260,23 +249,13 @@ CGPA: 7.72 / 10
 <img src="https://img.shields.io/github/followers/harsh0416-P?style=for-the-badge&amp;logo=github&amp;color=DC2626&amp;label=Followers" alt="GitHub followers"/>
 </a>
 
-<br><br>
-
-<a href="https://github.com/harsh0416-P">
-View my live GitHub contribution history
-</a>
-
-</div>
-
-### Contribution Animation
-
-<div align="center">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harsh0416-P/harsh0416-P/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harsh0416-P/harsh0416-P/output/github-snake.svg"/>
   <img width="100%" src="https://raw.githubusercontent.com/harsh0416-P/harsh0416-P/output/github-snake.svg" alt="GitHub Contribution Animation"/>
 </picture>
+
+[View contribution history](https://github.com/harsh0416-P#js-contribution-activity-description)
 
 </div>
 

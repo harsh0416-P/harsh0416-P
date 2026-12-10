@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 170" font-family="system-ui, sans-serif">
+<title>DuckDB speedup over Pandas</title>
+<style>@keyframes reveal{0%{transform:scaleX(.02)}35%,100%{transform:scaleX(1)}}.bar{transform-box:fill-box;transform-origin:left;animation:reveal 7s ease-out infinite}@media(prefers-reduced-motion:reduce){.bar{animation:none}}</style>
+<rect width="600" height="170" rx="14" fill="#12263a"/>
+<text x="18" y="30" font-size="22" fill="#edf5fa">Query speedup over Pandas</text>
+<text x="18" y="66" font-size="19" fill="#edf5fa">City</text><rect x="155" y="50" width="343" height="18" rx="4" fill="#294256"/><rect class="bar" x="155" y="50" width="226.38" height="18" rx="4" fill="#51d6c6"/><text x="518" y="66" font-size="19" fill="#edf5fa">2.31×</text>
+<text x="18" y="104" font-size="19" fill="#edf5fa">Property</text><rect x="155" y="88" width="343" height="18" rx="4" fill="#294256"/><rect class="bar" x="155" y="88" width="164.64" height="18" rx="4" fill="#51d6c6"/><text x="518" y="104" font-size="19" fill="#edf5fa">1.68×</text>
+<text x="18" y="142" font-size="19" fill="#edf5fa">Transaction</text><rect x="155" y="126" width="343" height="18" rx="4" fill="#294256"/><rect class="bar" x="155" y="126" width="302.82" height="18" rx="4" fill="#51d6c6"/><text x="518" y="142" font-size="19" fill="#edf5fa">3.09×</text>
+</svg>
