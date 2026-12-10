@@ -1,226 +1,27 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,55:075985,100:0F766E&height=195&section=header&text=Harsh%20Sanchaniya&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Analytics%20%7C%20Data%20Science%20%7C%20Artificial%20Intelligence&descAlignY=58&descSize=17" width="100%" alt="Profile Banner"/>
 
-<div align="center">
+I’m an MSc Data Science student at **REVA University, Bengaluru**, and a data analytics intern at **Cynaris Solutions**. I build tools for asking questions of data, testing forecasts, and exploring the results.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F1D1D,50:DC2626,100:F87171&height=230&section=header&text=Harsh%20Sanchaniya&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Analytics%20%7C%20Data%20Science%20%7C%20Artificial%20Intelligence&descAlignY=58&descSize=17" width="100%" alt="Profile Banner"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=25&duration=2500&pause=1000&color=EF4444&center=true&vCenter=true&width=750&lines=MSc+Data+Science+Student;Data+Analytics+Intern;Aspiring+AI+Engineer;Building+Intelligent+Data+Applications;Turning+Data+into+Actionable+Insights" alt="Typing Animation"/>
-
-<br>
-
-**MSc Data Science | Data Analytics | Machine Learning | AI Engineering**
-
-<br>
-
-<a href="https://harsh-portfolio-sigma-bay.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-DC2626?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/harsh-sanchaniya-10310b3a2/">
-<img src="https://img.shields.io/badge/LinkedIn-DC2626?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:harshsanchaniya2@gmail.com">
-<img src="https://img.shields.io/badge/Email-DC2626?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/>
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=harsh0416-P&amp;color=DC2626&amp;style=flat-square&amp;label=PROFILE+VIEWS" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/harsh0416-P?style=flat-square&amp;logo=github&amp;color=DC2626" alt="GitHub followers"/>
-
-<br><br>
-
-<a href="#about-me">About</a> ·
-<a href="#featured-projects">Projects</a> ·
-<a href="#technical-skills">Skills</a> ·
-<a href="#professional-experience">Experience</a> ·
-<a href="#education">Education</a> ·
-<a href="#github-activity">Activity</a>
-
-</div>
-
----
-
-## About Me
-
-I am an MSc Data Science student at REVA University, Bengaluru, with hands-on experience in data analytics, business intelligence, machine learning, forecasting, and AI-assisted application development.
-
-I enjoy building analytical solutions that transform raw data into meaningful insights, developing interactive dashboards, and exploring intelligent applications powered by large language models.
-
-My career goal is to become an AI Engineer with strong foundations in data science, software engineering, machine learning, and intelligent automation.
-
-| Profile | Details |
-|---|---|
-| Education | MSc Data Science, REVA University |
-| Experience | Data Analytics Intern, Cynaris Solutions |
-| Location | Bengaluru, India |
-| Primary Language | Python |
-| Interests | Data Science, Machine Learning, AI Agents |
-| Portfolio | [Explore my website](https://harsh-portfolio-sigma-bay.vercel.app/) |
-
----
+[Portfolio](https://harsh-portfolio-sigma-bay.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/harsh-sanchaniya-10310b3a2/) · [Email](mailto:harshsanchaniya2@gmail.com)
 
 ## Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### [AI Data Analyst Platform](https://github.com/harsh0416-P/ai-data-analyst-platform)
 
-<h3>AI Data Analyst Platform</h3>
+I brought querying, validation, caching, and reporting into one analytical pipeline. I used a **100,000-row synthetic benchmark** to compare DuckDB and Pandas and check how the cache behaved on repeat queries.
 
-<img src="https://img.shields.io/badge/Analytics%20Engineering-DC2626?style=flat-square" alt="Analytics Engineering"/>
+*Python · DuckDB · Pandas · NumPy*
 
-An integrated analytical platform combining automated data analysis, optimized queries, visualization, caching, and security auditing.
+| Project | What I built and tested |
+| --- | --- |
+| [AI-Powered NL-SQL Analyst](https://github.com/harsh0416-P/ai-powered-nl-sql-analyst) | Ask a question in plain English and query SQLite through a local language model. The prototype passed **9 of 9 SQL safety tests**. |
+| [Real Estate Forecasting Dashboard](https://github.com/harsh0416-P/real-estate-forecasting-dashboard) | Explore six-month price forecasts with uncertainty intervals. The model recorded **11.44% mean absolute percentage error** on synthetic holdout data. |
+| [Signova AI](https://github.com/harsh0416-P/Signova_AI) | Explore real-time Indian Sign Language recognition with computer vision and deep learning. |
+| SkyGuardian AI | Explore air-quality data and AQI predictions in a dashboard built for the NASA Space Apps Challenge. |
+| [Personal Portfolio](https://harsh-portfolio-sigma-bay.vercel.app/) | Browse my work, education, and internship experience. [Source code](https://github.com/harsh0416-P/Harsh_Portfolio) |
 
-<ul>
-<li>Modular analytical pipelines</li>
-<li>DuckDB query optimization</li>
-<li>100,000-row synthetic benchmark</li>
-<li>Query caching and validation</li>
-<li>Automated reporting</li>
-<li>Integrated capstone demonstration</li>
-</ul>
-
-<b>Technologies:</b> Python, Pandas, DuckDB, NumPy, Matplotlib
-
-<br><br>
-
-<a href="https://github.com/harsh0416-P/ai-data-analyst-platform">
-<img src="https://img.shields.io/badge/View%20Repository-DC2626?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Repository"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>AI-Powered NL-SQL Analyst</h3>
-
-<img src="https://img.shields.io/badge/Generative%20AI-DC2626?style=flat-square" alt="Generative AI"/>
-
-A prototype conversational analytics assistant that translates natural-language questions into SQL queries.
-
-<ul>
-<li>Natural Language to SQL</li>
-<li>Locally hosted language models</li>
-<li>FastAPI backend</li>
-<li>Read-only SQLite execution</li>
-<li>SQL query auditing</li>
-<li>9/9 SQL safety tests passed</li>
-</ul>
-
-<b>Technologies:</b> Python, Vanna, Ollama, Llama, SQLite, FastAPI
-
-<br><br>
-
-<a href="https://github.com/harsh0416-P/ai-powered-nl-sql-analyst">
-<img src="https://img.shields.io/badge/View%20Repository-DC2626?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Repository"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>Real Estate Forecasting Dashboard</h3>
-
-<img src="https://img.shields.io/badge/Time%20Series%20Forecasting-DC2626?style=flat-square" alt="Time Series Forecasting"/>
-
-A forecasting application for analyzing monthly average property listing prices using synthetic data.
-
-<ul>
-<li>600 synthetic property listings</li>
-<li>24 months of historical data</li>
-<li>Six-month forecasting horizon</li>
-<li>Forecast uncertainty intervals</li>
-<li>11.44% MAPE on synthetic holdout data</li>
-<li>5/5 automated validation tests passed</li>
-</ul>
-
-<b>Technologies:</b> Python, Prophet, Streamlit, Plotly, Scikit-learn
-
-<br><br>
-
-<a href="https://github.com/harsh0416-P/real-estate-forecasting-dashboard">
-<img src="https://img.shields.io/badge/View%20Repository-DC2626?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Repository"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>Signova AI</h3>
-
-<img src="https://img.shields.io/badge/Computer%20Vision-DC2626?style=flat-square" alt="Computer Vision"/>
-
-An AI-powered accessibility project designed to bridge communication gaps between Deaf and hearing individuals.
-
-<ul>
-<li>Indian Sign Language recognition</li>
-<li>Computer vision</li>
-<li>Deep learning</li>
-<li>Real-time recognition workflows</li>
-<li>Accessible communication</li>
-</ul>
-
-<b>Domain:</b> Artificial Intelligence, Computer Vision, Accessibility
-
-<br><br>
-
-<a href="https://github.com/harsh0416-P/Signova_AI">
-<img src="https://img.shields.io/badge/View%20Repository-DC2626?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View Repository"/>
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3>SkyGuardian AI</h3>
-
-<img src="https://img.shields.io/badge/Environmental%20Analytics-DC2626?style=flat-square" alt="Environmental Analytics"/>
-
-An environmental analytics dashboard developed for the NASA Space Apps Challenge.
-
-<ul>
-<li>Air-quality data analysis</li>
-<li>AQI prediction</li>
-<li>Environmental data visualization</li>
-<li>Interactive analytical dashboard</li>
-</ul>
-
-<b>Technologies:</b> Python, Machine Learning, Streamlit
-
-</td>
-<td width="50%" valign="top">
-
-<h3>Personal Portfolio</h3>
-
-<img src="https://img.shields.io/badge/Web%20Development-DC2626?style=flat-square" alt="Web Development"/>
-
-A personal portfolio website showcasing my technical projects, professional experience, education, and skills.
-
-<ul>
-<li>Professional profile</li>
-<li>Project showcase</li>
-<li>Technical skills</li>
-<li>Career journey</li>
-</ul>
-
-<br>
-
-<a href="https://harsh-portfolio-sigma-bay.vercel.app/">
-<img src="https://img.shields.io/badge/Live%20Website-DC2626?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Live Website"/>
-</a>
-
-<a href="https://github.com/harsh0416-P/Harsh_Portfolio">
-<img src="https://img.shields.io/badge/Source%20Code-DC2626?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Source Code"/>
-</a>
-
-</td>
-</tr>
-</table>
-
----
-
-## Additional Projects
+<details>
+<summary>More analytics and development projects</summary>
 
 | Project | Description |
 |---|---|
@@ -232,7 +33,7 @@ A personal portfolio website showcasing my technical projects, professional expe
 | Indian Air Quality Analytics | Automated EDA on 3,752 records and 11 variables |
 | [Django Registration System](https://github.com/harsh0416-P/django-registration-system) | Django forms, validation and backend development |
 
----
+</details>
 
 ## Technical Skills
 
@@ -263,7 +64,7 @@ A personal portfolio website showcasing my technical projects, professional expe
 <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&amp;logo=ollama&amp;logoColor=white" alt="Ollama"/>
 <img src="https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&amp;logo=meta&amp;logoColor=white" alt="Llama"/>
 <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&amp;logo=mlflow&amp;logoColor=white" alt="MLflow"/>
-<img src="https://img.shields.io/badge/Prophet-DC2626?style=for-the-badge" alt="Prophet"/>
+<img src="https://img.shields.io/badge/Prophet-075985?style=for-the-badge" alt="Prophet"/>
 <img src="https://img.shields.io/badge/Vanna%20AI-7F1D1D?style=for-the-badge" alt="Vanna"/>
 <img src="https://img.shields.io/badge/PandasAI-150458?style=for-the-badge" alt="PandasAI"/>
 
@@ -347,7 +148,7 @@ A three-month, project-based internship covering data analytics, business intell
 <div align="center">
 
 <a href="https://github.com/harsh0416-P/cynaris-internship-Harsh">
-<img src="https://img.shields.io/badge/Explore%20Full%20Internship%20Portfolio-DC2626?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Full Internship Portfolio"/>
+<img src="https://img.shields.io/badge/Explore%20Full%20Internship%20Portfolio-075985?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Full Internship Portfolio"/>
 </a>
 
 </div>
@@ -376,31 +177,6 @@ A three-month, project-based internship covering data analytics, business intell
 
 ---
 
-## Project Highlights
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Internship-12%20Weeks-DC2626?style=for-the-badge&amp;labelColor=14080A" alt="Internship 12 Weeks"/>
-<img src="https://img.shields.io/badge/Benchmark-100K%20Rows-DC2626?style=for-the-badge&amp;labelColor=14080A" alt="Benchmark 100K Rows"/>
-<img src="https://img.shields.io/badge/Forecasting-6%20Months-DC2626?style=for-the-badge&amp;labelColor=14080A" alt="Forecasting 6 Months"/>
-<img src="https://img.shields.io/badge/SQL%20Safety%20Tests-9%2F9-DC2626?style=for-the-badge&amp;labelColor=14080A" alt="SQL Safety Tests 9/9"/>
-<img src="https://img.shields.io/badge/Forecast%20Tests-5%2F5-DC2626?style=for-the-badge&amp;labelColor=14080A" alt="Forecast Tests 5/5"/>
-
-</div>
-
-| Area | Demonstrated Result |
-|---|---|
-| Analytics Engineering | Modular analytical pipeline with validation and reporting |
-| Performance Optimization | DuckDB and Pandas benchmark on 100,000 synthetic records |
-| Query Caching | Verified cache hits and cached-result isolation |
-| Security | Automated repository checks and read-only SQL validation |
-| Forecasting | 11.44% MAPE on a six-month synthetic-data holdout |
-| Reporting | CSV summaries, analytical charts and stakeholder documentation |
-
-> Results represent project-specific educational evaluations, not production guarantees.
-
----
-
 ## Education
 
 ### Master of Science in Data Science
@@ -425,7 +201,8 @@ CGPA: 7.72 / 10
 
 ---
 
-## Currently Learning
+<details>
+<summary>What I’m learning</summary>
 
 | Learning Area | Focus |
 |---|---|
@@ -438,30 +215,16 @@ CGPA: 7.72 / 10
 | MLOps | Experiment management and model deployment |
 | AI Engineering | Reliable, production-oriented AI applications |
 
----
-
-## Career Direction
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Data%20Analytics-Foundation-7F1D1D?style=for-the-badge" alt="Data Analytics Foundation"/>
-<img src="https://img.shields.io/badge/Data%20Science-Development-DC2626?style=for-the-badge" alt="Data Science Development"/>
-<img src="https://img.shields.io/badge/AI%20Engineering-Goal-EF4444?style=for-the-badge" alt="AI Engineering Goal"/>
-
-</div>
-
-My objective is to build practical and reliable AI applications by combining analytical thinking, machine learning, software engineering, and modern artificial intelligence technologies.
-
-I am interested in opportunities across Data Analytics, Data Science, Business Intelligence, Machine Learning, and AI Application Development.
-
----
+</details>
 
 ## GitHub Activity
+
+<img src="https://komarev.com/ghpvc/?username=harsh0416-P&amp;color=DC2626&amp;style=flat-square&amp;label=PROFILE+VIEWS" alt="Profile views"/>
 
 <div align="center">
 
 <a href="https://github.com/harsh0416-P?tab=repositories">
-<img src="https://img.shields.io/badge/Explore%20Repositories-DC2626?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Repositories"/>
+<img src="https://img.shields.io/badge/Explore%20Repositories-075985?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Repositories"/>
 </a>
 
 <a href="https://github.com/harsh0416-P">
@@ -492,30 +255,4 @@ View my live GitHub contribution history
 
 ## Connect With Me
 
-<div align="center">
-
-<a href="https://harsh-portfolio-sigma-bay.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-DC2626?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/>
-</a>
-
-<a href="https://www.linkedin.com/in/harsh-sanchaniya-10310b3a2/">
-<img src="https://img.shields.io/badge/LinkedIn-DC2626?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/>
-</a>
-
-<a href="mailto:harshsanchaniya2@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-DC2626?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail"/>
-</a>
-
-<a href="https://github.com/harsh0416-P">
-<img src="https://img.shields.io/badge/GitHub-DC2626?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"/>
-</a>
-
-<br><br>
-
-**Learn continuously. Build practically. Improve relentlessly.**
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F87171,50:DC2626,100:7F1D1D&height=130&section=footer" width="100%" alt="Footer Wave"/>
-
-</div>
+[Portfolio](https://harsh-portfolio-sigma-bay.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/harsh-sanchaniya-10310b3a2/) · [Email](mailto:harshsanchaniya2@gmail.com)
