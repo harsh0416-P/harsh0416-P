@@ -1,14 +1,14 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,55:075985,100:0F766E&height=195&section=header&text=Harsh%20Sanchaniya&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Analytics%20%7C%20Data%20Science%20%7C%20Artificial%20Intelligence&descAlignY=58&descSize=17" width="100%" alt="Profile Banner"/>
 
-I’m an MSc Data Science student at **REVA University, Bengaluru**, and a data analytics intern at **Cynaris Solutions**. I build tools for asking questions of data, testing forecasts, and exploring the results.
+I’m an MSc Data Science student at **REVA University, Bengaluru**, and a data analytics intern at **Cynaris Solutions**. I use Python and SQL to explore datasets, benchmark queries, and test forecasts.
 
 [Portfolio](https://harsh-portfolio-sigma-bay.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/harsh-sanchaniya-10310b3a2/) · [Email](mailto:harshsanchaniya2@gmail.com)
 
 ## Internship in practice
 
-[Explore the 12-week Cynaris portfolio](https://github.com/harsh0416-P/cynaris-internship-Harsh) · [Watch the capstone unfold in the final pull request](https://github.com/harsh0416-P/cynaris-internship-Harsh/pull/58)
+[12-week internship portfolio](https://github.com/harsh0416-P/cynaris-internship-Harsh) · [Capstone pull request](https://github.com/harsh0416-P/cynaris-internship-Harsh/pull/58)
 
-![Animated capstone workflow: validate data, explore patterns, query with DuckDB, audit and report](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=1800&pause=800&color=0891B2&width=560&lines=01++Validate+the+dataset;02++Explore+patterns+with+automated+EDA;03++Query+and+benchmark+with+DuckDB;04++Audit+results+and+generate+reports)
+![Capstone workflow: validate data, explore patterns, benchmark queries, audit and report](assets/capstone-workflow.svg)
 
 ### Which queries benefited most from DuckDB?
 
@@ -30,13 +30,25 @@ I brought querying, validation, caching, and reporting into one analytical pipel
 
 *Python · DuckDB · Pandas · NumPy*
 
-| Project | What I built and tested |
-| --- | --- |
-| [AI-Powered NL-SQL Analyst](https://github.com/harsh0416-P/ai-powered-nl-sql-analyst) | Ask a question in plain English and query SQLite through a local language model. The prototype passed **9 of 9 SQL safety tests**. |
-| [Real Estate Forecasting Dashboard](https://github.com/harsh0416-P/real-estate-forecasting-dashboard) | Explore six-month price forecasts with uncertainty intervals. The model recorded **11.44% mean absolute percentage error** on synthetic holdout data. |
-| [Signova AI](https://github.com/harsh0416-P/Signova_AI) | Explore real-time Indian Sign Language recognition with computer vision and deep learning. |
-| SkyGuardian AI | Explore air-quality data and AQI predictions in a dashboard built for the NASA Space Apps Challenge. |
-| [Personal Portfolio](https://harsh-portfolio-sigma-bay.vercel.app/) | Browse my work, education, and internship experience. [Source code](https://github.com/harsh0416-P/Harsh_Portfolio) |
+### [AI-Powered NL-SQL Analyst](https://github.com/harsh0416-P/ai-powered-nl-sql-analyst)
+
+Ask a question in plain English and query SQLite through a local language model. The prototype passed **9 of 9 SQL safety tests**.
+
+### [Real Estate Forecasting Dashboard](https://github.com/harsh0416-P/real-estate-forecasting-dashboard)
+
+Explore six-month price forecasts with uncertainty intervals. The model recorded **11.44% mean absolute percentage error** on synthetic holdout data.
+
+### [Signova AI](https://github.com/harsh0416-P/Signova_AI)
+
+Explore real-time Indian Sign Language recognition with computer vision and deep learning.
+
+### SkyGuardian AI
+
+Explore air-quality data and AQI predictions in a dashboard built for the NASA Space Apps Challenge.
+
+### [Personal Portfolio](https://harsh-portfolio-sigma-bay.vercel.app/)
+
+Browse my work, education, and internship experience. [Source code](https://github.com/harsh0416-P/Harsh_Portfolio)
 
 <details>
 <summary>More analytics and development projects</summary>

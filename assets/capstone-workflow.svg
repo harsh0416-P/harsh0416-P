@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="102" viewBox="0 0 600 102" font-family="system-ui,sans-serif">
+<title>Capstone workflow from data validation to reporting</title>
+<style>.step{animation:pulse 8s infinite}@keyframes pulse{0%,25%{fill:#59e3d2}30%,96%{fill:#8096a9}}@media(prefers-reduced-motion:reduce){.step{animation:none}}</style>
+<rect width="600" height="102" rx="14" fill="#12263a"/>
+<path d="M75 32H525" stroke="#496075" stroke-width="2"/>
+<g text-anchor="middle" transform="translate(75 0)"><circle class="step" style="animation-delay:0s" cy="32" r="7" fill="#8096a9"/><text y="64" fill="#edf5fa" font-size="20">Validate<tspan x="0" dy="22">data</tspan></text></g>
+<g text-anchor="middle" transform="translate(225 0)"><circle class="step" style="animation-delay:2s" cy="32" r="7" fill="#8096a9"/><text y="64" fill="#edf5fa" font-size="20">Explore<tspan x="0" dy="22">patterns</tspan></text></g>
+<g text-anchor="middle" transform="translate(375 0)"><circle class="step" style="animation-delay:4s" cy="32" r="7" fill="#8096a9"/><text y="64" fill="#edf5fa" font-size="20">Benchmark<tspan x="0" dy="22">queries</tspan></text></g>
+<g text-anchor="middle" transform="translate(525 0)"><circle class="step" style="animation-delay:6s" cy="32" r="7" fill="#8096a9"/><text y="64" fill="#edf5fa" font-size="20">Audit and<tspan x="0" dy="22">report</tspan></text></g>
+</svg>
