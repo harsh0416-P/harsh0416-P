@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 204" width="1100" height="204">
+<title>Harsh Sanchaniya | Data Analytics and Applied AI</title>
+<defs><linearGradient id="bg"><stop stop-color="#10131e"/><stop offset="1" stop-color="#301423"/></linearGradient><clipPath id="frame"><rect width="1100" height="204" rx="20"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1100" height="204" fill="url(#bg)"/>
+<g fill="none" stroke="#ff646e" stroke-width="1.6">
+<path opacity="0.22" d="M590 235 C745 215 780 -95 899 63 S1050 205 1160 65"/>
+<path opacity="0.25" d="M590 232 C745 207 780 -82 899 67 S1050 194 1160 63"/>
+<path opacity="0.28" d="M590 229 C745 199 780 -69 899 71 S1050 183 1160 61"/>
+<path opacity="0.30" d="M590 226 C745 191 780 -56 899 75 S1050 172 1160 59"/>
+<path opacity="0.33" d="M590 223 C745 183 780 -43 899 79 S1050 161 1160 57"/>
+<path opacity="0.36" d="M590 220 C745 175 780 -30 899 83 S1050 150 1160 55"/>
+<path opacity="0.39" d="M590 217 C745 167 780 -17 899 87 S1050 139 1160 53"/>
+<path opacity="0.42" d="M590 214 C745 159 780 -4 899 91 S1050 128 1160 51"/>
+<path opacity="0.44" d="M590 211 C745 151 780 9 899 95 S1050 117 1160 49"/>
+<path opacity="0.47" d="M590 208 C745 143 780 22 899 99 S1050 106 1160 47"/>
+<path opacity="0.50" d="M590 205 C745 135 780 35 899 103 S1050 95 1160 45"/>
+<path opacity="0.53" d="M590 202 C745 127 780 48 899 107 S1050 84 1160 43"/>
+<path opacity="0.56" d="M590 199 C745 119 780 61 899 111 S1050 73 1160 41"/>
+<path opacity="0.58" d="M590 196 C745 111 780 74 899 115 S1050 62 1160 39"/>
+<path opacity="0.61" d="M590 193 C745 103 780 87 899 119 S1050 51 1160 37"/>
+<path opacity="0.64" d="M590 190 C745 95 780 100 899 123 S1050 40 1160 35"/>
+<path opacity="0.67" d="M590 187 C745 87 780 113 899 127 S1050 29 1160 33"/>
+<path opacity="0.70" d="M590 184 C745 79 780 126 899 131 S1050 18 1160 31"/>
+<path opacity="0.72" d="M590 181 C745 71 780 139 899 135 S1050 7 1160 29"/>
+<path opacity="0.75" d="M590 178 C745 63 780 152 899 139 S1050 -4 1160 27"/>
+<path opacity="0.78" d="M590 175 C745 55 780 165 899 143 S1050 -15 1160 25"/>
+<path opacity="0.81" d="M590 172 C745 47 780 178 899 147 S1050 -26 1160 23"/>
+<path opacity="0.84" d="M590 169 C745 39 780 191 899 151 S1050 -37 1160 21"/>
+<path opacity="0.86" d="M590 166 C745 31 780 204 899 155 S1050 -48 1160 19"/>
+<path opacity="0.89" d="M590 163 C745 23 780 217 899 159 S1050 -59 1160 17"/>
+<path opacity="0.92" d="M590 160 C745 15 780 230 899 163 S1050 -70 1160 15"/>
+<path opacity="0.95" d="M590 157 C745 7 780 243 899 167 S1050 -81 1160 13"/>
+</g><g font-family="DejaVu Sans,Arial,sans-serif"><circle cx="54" cy="44" r="6" fill="#ff646e"/><text x="73" y="50" font-size="17" letter-spacing="3" fill="#ffc1c4">BENGALURU  /  INDIA</text>
+<text x="44" y="120" font-size="59" font-weight="700" letter-spacing="-2" fill="white">Harsh Sanchaniya</text>
+<text x="48" y="166" font-size="26" fill="#e4e6ef">Data Analytics  ·  Applied AI</text></g></g></svg>
