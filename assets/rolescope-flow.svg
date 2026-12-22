@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
+<title>RoleScope listing validation</title>
+<rect width="900" height="230" rx="16" fill="#10131e"/>
+<g stroke="#96a3b8" fill="#1d2332" stroke-width="1.5"><rect x="22" y="55" width="134" height="50" rx="25"/><rect x="486" y="48" width="164" height="64" rx="9"/><rect x="706" y="48" width="171" height="64" rx="9"/><rect x="244" y="174" width="154" height="40" rx="20"/><path d="M201 80 321 14 441 80 321 146Z" stroke="#ff707c" fill="#341c29"/></g>
+<path d="M156 80H197m-9-6 9 6-9 6M441 80H482m-9-6 9 6-9 6M650 80H702m-9-6 9 6-9 6M321 146V171m-6-8 6 8 6-8" stroke="#ff818b" stroke-width="2.4" fill="none"/>
+<g fill="#fafafa" font-family="Arial,sans-serif" font-size="19" text-anchor="middle"><text x="89" y="87">Read listing</text><text x="321" y="75">ID, title and</text><text x="321" y="97">URL present?</text><text x="568" y="75">Keep newest</text><text x="568" y="97">listing per ID</text><text x="791" y="75">Export CSV</text><text x="791" y="97">and run tests</text><text x="321" y="201">Skip listing</text><g fill="#ff929b" font-size="16"><text x="462" y="66">Yes</text><text x="345" y="164">No</text></g></g></svg>
