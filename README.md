@@ -1,4 +1,3 @@
-
 <img src="./assets/hs-banner.svg" width="100%" alt="Harsh Sanchaniya — Data Science & Applied AI" />
 
 <p align="center">
@@ -11,37 +10,77 @@
 
 MSc Data Science student at **REVA University, Bengaluru**.
 
-Building practical solutions in **Data Analytics, Machine Learning and Applied AI**, with a focus on intelligent automation, NLP and AI agents.
+Building practical solutions in **Data Analytics, Machine Learning and Applied AI**, with a focus on intelligent automation, NLP, AI agents and real-world product development.
 
 ---
 
-## 🚀 Currently Building — RoleScope AI
+## 🚀 Currently Building — Hirly
 
-[Explore Repository ↗](https://github.com/harsh0416-P/rolescope-ai)
+**From resume to hired.**
 
-An AI-powered career intelligence platform designed to analyze job markets, identify skill gaps and recommend relevant career opportunities.
+[Explore Repository ↗](https://github.com/harsh0416-P/hirly)
 
-| Job Listings | Companies | Features | Tests Passed |
+An all-in-one AI career platform being developed to help students and early-career professionals discover opportunities, understand skill gaps, optimize resumes and navigate their career journey.
+
+### Current Engineering Progress
+
+| Job Listings | Companies | Data Features | Tests Passed |
 |:---:|:---:|:---:|:---:|
-| 1,702 | 5 | 18 | 51 |
+| 1,702 | 5 | 23 | 84 |
+
+| Detected Skills | Job-Skill Matches | Boilerplate Matches Removed |
+|:---:|:---:|:---:|
+| 70 | 3,466 | 203 |
 
 **Data Sources:** Stripe · Airbnb · Coinbase · Cloudflare · Discord
 
 ```mermaid
-flowchart LR
-    A[Job APIs] --> B[Data Pipeline]
-    B --> C[Analytics]
-    C --> D[Feature Engineering]
-    D -.-> E[NLP]
-    E -.-> F[Job Matching]
-    F -.-> G[AI Assistant]
+flowchart TD
+    A[Job APIs] --> B[Data Ingestion]
+    B --> C[Data Cleaning]
+    C --> D[Exploratory Analytics]
+    D --> E[Feature Engineering]
+    E --> F[NLP Skill Extraction]
+    F --> G[Skill Demand Intelligence]
+    G -.-> H[Indian Job Market Integration]
+    H -.-> I[Semantic Resume Matching]
+    I -.-> J[Personalized Career Recommendations]
+    J -.-> K[AI Career Copilot]
 
+    style A fill:#065f46,color:#fff
+    style B fill:#065f46,color:#fff
+    style C fill:#065f46,color:#fff
     style D fill:#065f46,color:#fff
+    style E fill:#065f46,color:#fff
+    style F fill:#065f46,color:#fff
+    style G fill:#065f46,color:#fff
 ```
 
-**Completed:** API integration, data cleaning, EDA, description processing, experience extraction and seniority classification.
+**Completed**
 
-**Upcoming:** Skill extraction, semantic resume matching and AI-powered recommendations.
+- Multi-company API integration and automated data processing.
+- Exploratory data analysis and feature engineering.
+- Job description processing and experience extraction.
+- Seniority classification and work-mode detection.
+- Rule-based NLP skill extraction and alias normalization.
+- Boilerplate filtering and skill demand analytics.
+- Automated validation with 84 passing tests.
+
+**Product Roadmap**
+
+| Module | Planned Functionality |
+|---|---|
+| Hirly Resume | AI resume builder and ATS analysis |
+| Hirly Match | Semantic job and resume matching |
+| Hirly Skills | Skill gap analysis and learning roadmaps |
+| Hirly Apply | Job discovery and application tracking |
+| Hirly Prep | AI interview preparation |
+| Hirly Insights | Live Indian job market intelligence |
+| Hirly Copilot | Personalized AI career assistant |
+
+**Next milestone:** Indian job market integration, automated data refresh and production-ready database architecture.
+
+*Currently under active development.*
 
 ---
 
@@ -113,10 +152,11 @@ Developed a financial intelligence solution for mutual fund performance, risk an
 |---|---|
 | Programming | Python, SQL, C, JavaScript |
 | Data Analytics | Pandas, NumPy, Polars, Excel |
+| NLP & Feature Engineering | Regex, Text Processing, Skill Extraction, BeautifulSoup |
 | ML & AI | Scikit-learn, Prophet, NLP, LLMs, Bi-GRU |
 | Databases | MySQL, PostgreSQL, SQLite, MongoDB, DuckDB |
 | Visualization | Power BI, Matplotlib, Seaborn, Plotly |
-| Development | FastAPI, Django, React, Streamlit |
+| Development | FastAPI, Django, React, Streamlit, REST APIs |
 | MLOps & Tools | MLflow, Git, Pytest, Jupyter |
 
 ---
@@ -126,7 +166,7 @@ Developed a financial intelligence solution for mutual fund performance, risk an
 **MSc Data Science** — REVA University, Bengaluru  
 **BCA** — Atmiya University, Rajkot · CGPA: 7.72/10
 
-**Currently Learning:** AI Agents · RAG · Vector Databases · Embeddings · Data Engineering
+**Currently Learning:** AI Agents · RAG · Vector Databases · Embeddings · Data Engineering · Production AI Systems
 
 ---
 
@@ -140,5 +180,9 @@ Developed a financial intelligence solution for mutual fund performance, risk an
 ---
 
 <p align="center">
-  <b>Open to Data Analytics, Machine Learning & AI Engineering opportunities.</b>
+  <b>Building intelligent products. Solving real-world problems.</b>
+</p>
+
+<p align="center">
+  Open to Data Analytics, Machine Learning & AI Engineering opportunities.
 </p>
